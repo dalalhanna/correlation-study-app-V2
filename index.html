@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Are body weight and energetic requirements correlated?</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jstat@latest/dist/jstat.min.js"></script>
+</head>
+<body>
+  <h1>Are body weight and energetic requirements correlated?</h1>
+  <p id="descriptor">
+    Collect data by clicking the top button. Once you think you have enough data, you can view the correlation results by clicking the button that appears below the graph (you need at least n = 5 to test the correlation).<br>
+    Record your data in the spreadsheet online. Run the analysis again for each of the four animal species (represented by red, blue, green, orange).
+  </p>
+  <div id="controls">
+    <label for="species">Select species:</label>
+    <select id="species">
+      <option value="red">Species 1 (red)</option>
+      <option value="blue">Species 2 (blue)</option>
+      <option value="green">Species 3 (green)</option>
+      <option value="orange">Species 4 (orange)</option>
+    </select>
+    <button id="addPoint">Click on this button to collect another datapoint</button>
+  </div>
+  <canvas id="scatterPlot"></canvas>
+  <div id="results" style="display:none;">
+    <button id="testCorrelation">Test the correlation</button>
+    <p id="output"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
